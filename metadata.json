@@ -1,0 +1,9 @@
+{
+  "name": "E-Park Mo",
+  "description": "The Philippines' first P2P marketplace for secured, shaded, and CCTV-monitored parking.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
